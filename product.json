@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Noise-Cancelling Headphones",
+    "category": "Electronics",
+    "price": 79.99,
+    "previous_price": 129.99,
+    "stock": 45,
+    "image": "./assets/images/product/headphone.webp"
+  },
+  {
+    "id": 2,
+    "name": "Organic Cotton T-Shirt",
+    "category": "Clothing",
+    "price": 24.99,
+    "previous_price": 34.99,
+    "stock": 120,
+    "image": "./assets/images/product/organic-cotton-tshirt.webp"
+  },
+  {
+    "id": 3,
+    "name": "Stainless Steel Water Bottle",
+    "category": "Home & Kitchen",
+    "price": 18.5,
+    "previous_price": 25.0,
+    "stock": 78,
+    "image": "./assets/images/product/stainless-still-water-bottle.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Yoga Mat with Carrying Strap",
+    "category": "Sports & Fitness",
+    "price": 32.99,
+    "previous_price": 45.99,
+    "stock": 32,
+    "image": "./assets/images/product/yoga-mat.webp"
+  },
+  {
+    "id": 5,
+    "name": "Professional Blender",
+    "category": "Home & Kitchen",
+    "price": 89.99,
+    "previous_price": 129.99,
+    "stock": 15,
+    "image": "./assets/images/product/professional-blender.webp"
+  },
+  {
+    "id": 6,
+    "name": "Leather Wallet",
+    "category": "Accessories",
+    "price": 39.99,
+    "previous_price": 49.99,
+    "stock": 63,
+    "image": "./assets/images/product/leather-wallet.webp"
+  },
+  {
+    "id": 7,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 199.99,
+    "previous_price": 249.99,
+    "stock": 28,
+    "image": "./assets/images/product/Samaung-Galaxy-Watch-7-AI-Smart-Watch.webp"
+  },
+  {
+    "id": 8,
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "price": 74.99,
+    "previous_price": 89.99,
+    "stock": 41,
+    "image": "./assets/images/product/running-shoes.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Coffee Maker",
+    "category": "Home & Kitchen",
+    "price": 54.99,
+    "previous_price": 69.99,
+    "stock": 22,
+    "image": "./assets/images/product/coffee-maker.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Backpack",
+    "category": "Accessories",
+    "price": 49.99,
+    "previous_price": 59.99,
+    "stock": 56,
+    "image": "./assets/images/product/backpack.webp"
+  },
+  {
+    "id": 11,
+    "name": "Sunglasses",
+    "category": "Accessories",
+    "price": 89.99,
+    "previous_price": 119.99,
+    "stock": 37,
+    "image": "./assets/images/product/Aolon-E9-Upgrade-Bluetooth-5.0-Smart-Sunglasses-1.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Desk Lamp",
+    "category": "Home & Kitchen",
+    "price": 29.99,
+    "previous_price": 39.99,
+    "stock": 84,
+    "image": "./assets/images/product/Lepower_Adjustable_Gooseneck_Black_Desk_Lamp_for_Task.webp"
+  }
+]
